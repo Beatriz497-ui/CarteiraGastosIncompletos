@@ -2,7 +2,7 @@ const URL =
   'https://jsonplaceholder.typicode.com/posts'
 
 export async function enviarGasto(gasto) {
-  const response = await fetch(XXX, {
+  const response = await fetch(URL, {
     method: 'POST',
 
     headers: {

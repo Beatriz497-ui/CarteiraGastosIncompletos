@@ -8,8 +8,12 @@ export default function GastoItem({
 }) {
   return (
     <View
-      style={styles.container}
-    >
+      style={styles.container}>
+      {/* Organizando as informações do item atual da lista */}
+     <Text style={styles.descricao}>{gasto.descricao}</Text>
+      <Text style={styles.valor}>{formatarMoeda(gasto.valor)}</Text>
+      <Text style={styles.categoria}>{gasto.categoria}</Text>
+
      
       <Pressable
         onPress={() => onExcluir(gasto.id)}
@@ -27,6 +31,7 @@ export default function GastoItem({
 const styles = StyleSheet.create({
   container: {
     borderWidth: 1,
+    borderColor: '#ddd', // Uma cor de borda para destacar o card
     padding: 15,
     marginBottom: 10,
     borderRadius: 10        
